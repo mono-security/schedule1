@@ -1,85 +1,85 @@
 {
   "schedule": {
     "group": "ТД-26-11-1",
-    "weekLabel": "30.11 — 05.12",
+    "weekLabel": "07.12 — 12.12",
     "days": [
       {
-        "key": "2026-11-30",
+        "key": "2026-12-07",
         "weekday": "понедельник",
-        "date": "2026-11-30",
-        "dateLabel": "30.11",
+        "date": "2026-12-07",
+        "dateLabel": "07.12",
         "lessons": [
           {
             "lessonNo": "КЧ",
             "kind": "class_hour",
-            "time": "13:30–14:15",
-            "startMin": 810,
-            "endMin": 855,
+            "time": "08:10–08:55",
+            "startMin": 490,
+            "endMin": 535,
             "subject": "Классный час \"Разговоры о важном\"",
             "teacher": "Евлахова Ирина Игоревна",
-            "room": "ДО",
+            "room": "402/3",
             "isReplacement": false,
-            "id": "2026-11-30-КЧ-810-0",
-            "dayKey": "2026-11-30",
+            "id": "2026-12-07-КЧ-490-0",
+            "dayKey": "2026-12-07",
             "weekday": "понедельник",
-            "date": "2026-11-30",
-            "dateLabel": "30.11"
-          }
-        ]
-      },
-      {
-        "key": "2026-12-01",
-        "weekday": "вторник",
-        "date": "2026-12-01",
-        "dateLabel": "01.12",
-        "lessons": [
+            "date": "2026-12-07",
+            "dateLabel": "07.12"
+          },
           {
             "lessonNo": "1",
             "kind": "class",
-            "time": "08:10–09:40",
-            "startMin": 490,
-            "endMin": 580,
-            "subject": "СЕССИЯ",
-            "teacher": "",
-            "room": "",
+            "time": "09:00–10:20",
+            "startMin": 540,
+            "endMin": 620,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "402/3",
             "isReplacement": false,
-            "id": "2026-12-01-1-490-0",
-            "dayKey": "2026-12-01",
-            "weekday": "вторник",
-            "date": "2026-12-01",
-            "dateLabel": "01.12"
-          }
-        ]
-      },
-      {
-        "key": "2026-12-02",
-        "weekday": "среда",
-        "date": "2026-12-02",
-        "dateLabel": "02.12",
-        "lessons": [
+            "id": "2026-12-07-1-540-1",
+            "dayKey": "2026-12-07",
+            "weekday": "понедельник",
+            "date": "2026-12-07",
+            "dateLabel": "07.12"
+          },
           {
-            "lessonNo": "6",
+            "lessonNo": "2",
             "kind": "class",
-            "time": "17:00–18:30",
-            "startMin": 1020,
-            "endMin": 1110,
-            "subject": "СЕССИЯ",
-            "teacher": "",
-            "room": "",
+            "time": "10:25–11:45",
+            "startMin": 625,
+            "endMin": 705,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "402/3",
             "isReplacement": false,
-            "id": "2026-12-02-6-1020-0",
-            "dayKey": "2026-12-02",
-            "weekday": "среда",
-            "date": "2026-12-02",
-            "dateLabel": "02.12"
+            "id": "2026-12-07-2-625-2",
+            "dayKey": "2026-12-07",
+            "weekday": "понедельник",
+            "date": "2026-12-07",
+            "dateLabel": "07.12"
+          },
+          {
+            "lessonNo": "3",
+            "kind": "class",
+            "time": "11:55–13:15",
+            "startMin": 715,
+            "endMin": 795,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "402/3",
+            "isReplacement": false,
+            "id": "2026-12-07-3-715-3",
+            "dayKey": "2026-12-07",
+            "weekday": "понедельник",
+            "date": "2026-12-07",
+            "dateLabel": "07.12"
           }
         ]
       },
       {
-        "key": "2026-12-04",
-        "weekday": "пятница",
-        "date": "2026-12-04",
-        "dateLabel": "04.12",
+        "key": "2026-12-08",
+        "weekday": "вторник",
+        "date": "2026-12-08",
+        "dateLabel": "08.12",
         "lessons": [
           {
             "lessonNo": "1",
@@ -89,13 +89,13 @@
             "endMin": 580,
             "subject": "УП.04 Учебная практика ПМ.04",
             "teacher": "Евлахова И.И.",
-            "room": "402/3",
+            "room": "",
             "isReplacement": false,
-            "id": "2026-12-04-1-490-0",
-            "dayKey": "2026-12-04",
-            "weekday": "пятница",
-            "date": "2026-12-04",
-            "dateLabel": "04.12"
+            "id": "2026-12-08-1-490-0",
+            "dayKey": "2026-12-08",
+            "weekday": "вторник",
+            "date": "2026-12-08",
+            "dateLabel": "08.12"
           },
           {
             "lessonNo": "2",
@@ -105,13 +105,13 @@
             "endMin": 680,
             "subject": "УП.04 Учебная практика ПМ.04",
             "teacher": "Евлахова И.И.",
-            "room": "402/3",
+            "room": "",
             "isReplacement": false,
-            "id": "2026-12-04-2-590-1",
-            "dayKey": "2026-12-04",
-            "weekday": "пятница",
-            "date": "2026-12-04",
-            "dateLabel": "04.12"
+            "id": "2026-12-08-2-590-1",
+            "dayKey": "2026-12-08",
+            "weekday": "вторник",
+            "date": "2026-12-08",
+            "dateLabel": "08.12"
           },
           {
             "lessonNo": "3",
@@ -121,21 +121,189 @@
             "endMin": 790,
             "subject": "УП.04 Учебная практика ПМ.04",
             "teacher": "Евлахова И.И.",
-            "room": "402/3",
+            "room": "",
             "isReplacement": false,
-            "id": "2026-12-04-3-700-2",
-            "dayKey": "2026-12-04",
-            "weekday": "пятница",
-            "date": "2026-12-04",
-            "dateLabel": "04.12"
+            "id": "2026-12-08-3-700-2",
+            "dayKey": "2026-12-08",
+            "weekday": "вторник",
+            "date": "2026-12-08",
+            "dateLabel": "08.12"
           }
         ]
       },
       {
-        "key": "2026-12-05",
+        "key": "2026-12-09",
+        "weekday": "среда",
+        "date": "2026-12-09",
+        "dateLabel": "09.12",
+        "lessons": [
+          {
+            "lessonNo": "1",
+            "kind": "class",
+            "time": "08:10–09:40",
+            "startMin": 490,
+            "endMin": 580,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "",
+            "isReplacement": false,
+            "id": "2026-12-09-1-490-0",
+            "dayKey": "2026-12-09",
+            "weekday": "среда",
+            "date": "2026-12-09",
+            "dateLabel": "09.12"
+          },
+          {
+            "lessonNo": "2",
+            "kind": "class",
+            "time": "09:50–11:20",
+            "startMin": 590,
+            "endMin": 680,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "",
+            "isReplacement": false,
+            "id": "2026-12-09-2-590-1",
+            "dayKey": "2026-12-09",
+            "weekday": "среда",
+            "date": "2026-12-09",
+            "dateLabel": "09.12"
+          },
+          {
+            "lessonNo": "3",
+            "kind": "class",
+            "time": "11:40–13:10",
+            "startMin": 700,
+            "endMin": 790,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "",
+            "isReplacement": false,
+            "id": "2026-12-09-3-700-2",
+            "dayKey": "2026-12-09",
+            "weekday": "среда",
+            "date": "2026-12-09",
+            "dateLabel": "09.12"
+          }
+        ]
+      },
+      {
+        "key": "2026-12-10",
+        "weekday": "четверг",
+        "date": "2026-12-10",
+        "dateLabel": "10.12",
+        "lessons": [
+          {
+            "lessonNo": "1",
+            "kind": "class",
+            "time": "08:10–09:40",
+            "startMin": 490,
+            "endMin": 580,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "",
+            "isReplacement": false,
+            "id": "2026-12-10-1-490-0",
+            "dayKey": "2026-12-10",
+            "weekday": "четверг",
+            "date": "2026-12-10",
+            "dateLabel": "10.12"
+          },
+          {
+            "lessonNo": "2",
+            "kind": "class",
+            "time": "09:50–11:20",
+            "startMin": 590,
+            "endMin": 680,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "",
+            "isReplacement": false,
+            "id": "2026-12-10-2-590-1",
+            "dayKey": "2026-12-10",
+            "weekday": "четверг",
+            "date": "2026-12-10",
+            "dateLabel": "10.12"
+          },
+          {
+            "lessonNo": "3",
+            "kind": "class",
+            "time": "11:40–13:10",
+            "startMin": 700,
+            "endMin": 790,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "",
+            "isReplacement": false,
+            "id": "2026-12-10-3-700-2",
+            "dayKey": "2026-12-10",
+            "weekday": "четверг",
+            "date": "2026-12-10",
+            "dateLabel": "10.12"
+          }
+        ]
+      },
+      {
+        "key": "2026-12-11",
+        "weekday": "пятница",
+        "date": "2026-12-11",
+        "dateLabel": "11.12",
+        "lessons": [
+          {
+            "lessonNo": "1",
+            "kind": "class",
+            "time": "08:10–09:40",
+            "startMin": 490,
+            "endMin": 580,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "",
+            "isReplacement": false,
+            "id": "2026-12-11-1-490-0",
+            "dayKey": "2026-12-11",
+            "weekday": "пятница",
+            "date": "2026-12-11",
+            "dateLabel": "11.12"
+          },
+          {
+            "lessonNo": "2",
+            "kind": "class",
+            "time": "09:50–11:20",
+            "startMin": 590,
+            "endMin": 680,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "",
+            "isReplacement": false,
+            "id": "2026-12-11-2-590-1",
+            "dayKey": "2026-12-11",
+            "weekday": "пятница",
+            "date": "2026-12-11",
+            "dateLabel": "11.12"
+          },
+          {
+            "lessonNo": "3",
+            "kind": "class",
+            "time": "11:40–13:10",
+            "startMin": 700,
+            "endMin": 790,
+            "subject": "УП.04 Учебная практика ПМ.04",
+            "teacher": "Евлахова И.И.",
+            "room": "",
+            "isReplacement": false,
+            "id": "2026-12-11-3-700-2",
+            "dayKey": "2026-12-11",
+            "weekday": "пятница",
+            "date": "2026-12-11",
+            "dateLabel": "11.12"
+          }
+        ]
+      },
+      {
+        "key": "2026-12-12",
         "weekday": "суббота",
-        "date": "2026-12-05",
-        "dateLabel": "05.12",
+        "date": "2026-12-12",
+        "dateLabel": "12.12",
         "lessons": [
           {
             "lessonNo": "1",
@@ -145,13 +313,13 @@
             "endMin": 555,
             "subject": "УП.04 Учебная практика ПМ.04",
             "teacher": "Евлахова И.И.",
-            "room": "402/3",
+            "room": "",
             "isReplacement": false,
-            "id": "2026-12-05-1-495-0",
-            "dayKey": "2026-12-05",
+            "id": "2026-12-12-1-495-0",
+            "dayKey": "2026-12-12",
             "weekday": "суббота",
-            "date": "2026-12-05",
-            "dateLabel": "05.12"
+            "date": "2026-12-12",
+            "dateLabel": "12.12"
           },
           {
             "lessonNo": "2",
@@ -161,13 +329,13 @@
             "endMin": 625,
             "subject": "УП.04 Учебная практика ПМ.04",
             "teacher": "Евлахова И.И.",
-            "room": "402/3",
+            "room": "",
             "isReplacement": false,
-            "id": "2026-12-05-2-565-1",
-            "dayKey": "2026-12-05",
+            "id": "2026-12-12-2-565-1",
+            "dayKey": "2026-12-12",
             "weekday": "суббота",
-            "date": "2026-12-05",
-            "dateLabel": "05.12"
+            "date": "2026-12-12",
+            "dateLabel": "12.12"
           },
           {
             "lessonNo": "3",
@@ -177,20 +345,20 @@
             "endMin": 705,
             "subject": "УП.04 Учебная практика ПМ.04",
             "teacher": "Евлахова И.И.",
-            "room": "402/3",
+            "room": "",
             "isReplacement": false,
-            "id": "2026-12-05-3-645-2",
-            "dayKey": "2026-12-05",
+            "id": "2026-12-12-3-645-2",
+            "dayKey": "2026-12-12",
             "weekday": "суббота",
-            "date": "2026-12-05",
-            "dateLabel": "05.12"
+            "date": "2026-12-12",
+            "dateLabel": "12.12"
           }
         ]
       }
     ],
     "sourceName": "ЭУиК.xls",
-    "sourceModifiedAt": "2026-12-04T09:37:32+00:00",
-    "fetchedAt": "2026-12-05T20:59:53.415Z"
+    "sourceModifiedAt": "2026-12-06T03:12:38+00:00",
+    "fetchedAt": "2026-12-06T20:59:28.910Z"
   },
   "stale": false,
   "warning": null
