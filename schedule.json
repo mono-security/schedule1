@@ -201,7 +201,7 @@
             "endMin": 580,
             "subject": "УП.04 Учебная практика ПМ.04",
             "teacher": "Евлахова И.И.",
-            "room": "",
+            "room": "402/3",
             "isReplacement": false,
             "id": "2026-12-17-1-490-0",
             "dayKey": "2026-12-17",
@@ -217,7 +217,7 @@
             "endMin": 680,
             "subject": "УП.04 Учебная практика ПМ.04",
             "teacher": "Евлахова И.И.",
-            "room": "",
+            "room": "402/3",
             "isReplacement": false,
             "id": "2026-12-17-2-590-1",
             "dayKey": "2026-12-17",
@@ -233,7 +233,7 @@
             "endMin": 790,
             "subject": "УП.04 Учебная практика ПМ.04",
             "teacher": "Евлахова И.И.",
-            "room": "",
+            "room": "402/3",
             "isReplacement": false,
             "id": "2026-12-17-3-700-2",
             "dayKey": "2026-12-17",
@@ -357,8 +357,8 @@
       }
     ],
     "sourceName": "ЭУиК.xls",
-    "sourceModifiedAt": "2026-12-15T16:39:14+00:00",
-    "fetchedAt": "2026-12-16T06:11:42.799Z"
+    "sourceModifiedAt": "2026-12-16T11:21:51+00:00",
+    "fetchedAt": "2026-12-16T21:26:51.729Z"
   },
   "stale": false,
   "warning": null
